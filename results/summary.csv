@@ -1,0 +1,5 @@
+strategy,1. Əvvəl,2. Yeni taktika,3. Köhnə qayıdır,retrains,seconds
+Drift-triggered,0.93,0.527,0.886,15.0,13.2
+Replay,0.937,0.715,0.998,27.0,37.2
+Sliding window,0.966,0.543,0.886,27.0,30.1
+Static,0.93,0.051,0.989,0.0,0.0

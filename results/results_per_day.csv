@@ -1,0 +1,109 @@
+day,strategy,pr_auc,phase
+3,Static,1.0,1. Əvvəl
+3,Sliding window,1.0,1. Əvvəl
+3,Drift-triggered,1.0,1. Əvvəl
+3,Replay,1.0,1. Əvvəl
+4,Static,0.9916825286266134,1. Əvvəl
+4,Sliding window,0.9676067328935798,1. Əvvəl
+4,Drift-triggered,0.9916825286266134,1. Əvvəl
+4,Replay,0.9676067328935798,1. Əvvəl
+5,Static,0.8894849528285589,1. Əvvəl
+5,Sliding window,1.0,1. Əvvəl
+5,Drift-triggered,0.8894849528285589,1. Əvvəl
+5,Replay,1.0,1. Əvvəl
+6,Static,0.9176863619613016,1. Əvvəl
+6,Sliding window,0.9038575568970326,1. Əvvəl
+6,Drift-triggered,0.9176863619613016,1. Əvvəl
+6,Replay,0.9390244692554054,1. Əvvəl
+7,Static,0.899137909634844,1. Əvvəl
+7,Sliding window,0.913704945273598,1. Əvvəl
+7,Drift-triggered,0.899137909634844,1. Əvvəl
+7,Replay,0.9891526964743514,1. Əvvəl
+8,Static,0.8959946215052386,1. Əvvəl
+8,Sliding window,0.9722308299445639,1. Əvvəl
+8,Drift-triggered,0.8959946215052386,1. Əvvəl
+8,Replay,0.9811158350524717,1. Əvvəl
+9,Static,0.9332364934241861,1. Əvvəl
+9,Sliding window,0.9718579045723038,1. Əvvəl
+9,Drift-triggered,0.9332364934241861,1. Əvvəl
+9,Replay,0.700607923380503,1. Əvvəl
+10,Static,0.9245139651571735,1. Əvvəl
+10,Sliding window,0.996188699133473,1. Əvvəl
+10,Drift-triggered,0.9245139651571735,1. Əvvəl
+10,Replay,0.918823618323469,1. Əvvəl
+11,Static,0.9193124349171437,1. Əvvəl
+11,Sliding window,0.9662718227409924,1. Əvvəl
+11,Drift-triggered,0.9193124349171437,1. Əvvəl
+11,Replay,0.9371573273318125,1. Əvvəl
+12,Static,0.006218908779354763,2. Yeni taktika
+12,Sliding window,0.16932164526814691,2. Yeni taktika
+12,Drift-triggered,0.006218908779354763,2. Yeni taktika
+12,Replay,0.10701572399185802,2. Yeni taktika
+13,Static,0.0029479960862703832,2. Yeni taktika
+13,Sliding window,0.5240505437947384,2. Yeni taktika
+13,Drift-triggered,0.5240505437947384,2. Yeni taktika
+13,Replay,0.6213928664593811,2. Yeni taktika
+14,Static,0.012285408538777126,2. Yeni taktika
+14,Sliding window,0.568092548656662,2. Yeni taktika
+14,Drift-triggered,0.568092548656662,2. Yeni taktika
+14,Replay,0.6720638235401069,2. Yeni taktika
+15,Static,0.004885173991394378,2. Yeni taktika
+15,Sliding window,0.4535296152828725,2. Yeni taktika
+15,Drift-triggered,0.4535296152828725,2. Yeni taktika
+15,Replay,0.6359986721239979,2. Yeni taktika
+16,Static,0.01429023805717787,2. Yeni taktika
+16,Sliding window,0.5608626073422531,2. Yeni taktika
+16,Drift-triggered,0.5608626073422531,2. Yeni taktika
+16,Replay,0.7181453682875243,2. Yeni taktika
+17,Static,0.1478005710440232,2. Yeni taktika
+17,Sliding window,0.15828653837841164,2. Yeni taktika
+17,Drift-triggered,0.15828653837841164,2. Yeni taktika
+17,Replay,0.8023669446093087,2. Yeni taktika
+18,Static,0.18250612994038268,2. Yeni taktika
+18,Sliding window,0.7127200561802255,2. Yeni taktika
+18,Drift-triggered,0.7127200561802255,2. Yeni taktika
+18,Replay,0.928666523476545,2. Yeni taktika
+19,Static,0.05199175892583702,2. Yeni taktika
+19,Sliding window,0.6987797586906392,2. Yeni taktika
+19,Drift-triggered,0.6987797586906392,2. Yeni taktika
+19,Replay,0.9337068904163466,2. Yeni taktika
+20,Static,0.05304717231254849,2. Yeni taktika
+20,Sliding window,0.7962919247489979,2. Yeni taktika
+20,Drift-triggered,0.7962919247489979,2. Yeni taktika
+20,Replay,0.9160205118688814,2. Yeni taktika
+21,Static,0.03731203248507979,2. Yeni taktika
+21,Sliding window,0.7905595537860064,2. Yeni taktika
+21,Drift-triggered,0.7905595537860064,2. Yeni taktika
+21,Replay,0.8151775723700061,2. Yeni taktika
+22,Static,0.9951109056407246,3. Köhnə qayıdır
+22,Sliding window,0.0936122861294387,3. Köhnə qayıdır
+22,Drift-triggered,0.0936122861294387,3. Köhnə qayıdır
+22,Replay,1.0,3. Köhnə qayıdır
+23,Static,0.9752750440973869,3. Köhnə qayıdır
+23,Sliding window,0.9963955950540958,3. Köhnə qayıdır
+23,Drift-triggered,0.9963955950540958,3. Köhnə qayıdır
+23,Replay,0.999937343358396,3. Köhnə qayıdır
+24,Static,0.9958744247205786,3. Köhnə qayıdır
+24,Sliding window,0.9988579648390201,3. Köhnə qayıdır
+24,Drift-triggered,0.9988579648390201,3. Köhnə qayıdır
+24,Replay,0.9969160822332234,3. Köhnə qayıdır
+25,Static,1.0,3. Köhnə qayıdır
+25,Sliding window,0.9998510422901972,3. Köhnə qayıdır
+25,Drift-triggered,0.9998510422901972,3. Köhnə qayıdır
+25,Replay,0.9999999999999999,3. Köhnə qayıdır
+26,Static,0.9862832797533821,3. Köhnə qayıdır
+26,Sliding window,0.9999373433583959,3. Köhnə qayıdır
+26,Drift-triggered,0.9999373433583959,3. Köhnə qayıdır
+26,Replay,0.990453774809037,3. Köhnə qayıdır
+27,Static,0.9961430575035063,3. Köhnə qayıdır
+27,Sliding window,0.9999999999999999,3. Köhnə qayıdır
+27,Drift-triggered,0.9999999999999999,3. Köhnə qayıdır
+27,Replay,0.9999999999999999,3. Köhnə qayıdır
+28,Static,0.9833607712635904,3. Köhnə qayıdır
+28,Sliding window,0.9999999999999999,3. Köhnə qayıdır
+28,Drift-triggered,0.9999999999999999,3. Köhnə qayıdır
+28,Replay,1.0,3. Köhnə qayıdır
+29,Static,0.9819188641964636,3. Köhnə qayıdır
+29,Sliding window,0.9999999999999998,3. Köhnə qayıdır
+29,Drift-triggered,0.9999999999999999,3. Köhnə qayıdır
+29,Replay,1.0,3. Köhnə qayıdır

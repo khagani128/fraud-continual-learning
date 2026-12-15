@@ -1,0 +1,7 @@
+,mean,mean,mean,std,std,std
+phase,1. Əvvəl,2. Yeni taktika,3. Köhnə qayıdır,1. Əvvəl,2. Yeni taktika,3. Köhnə qayıdır
+strategy,,,,,,
+Drift-triggered,0.93,0.523,0.886,0.0,0.016,0.012
+Replay,0.937,0.68,0.984,0.0,0.037,0.015
+Sliding window,0.966,0.556,0.878,0.0,0.032,0.001
+Static,0.93,0.055,0.989,0.0,0.002,0.0
