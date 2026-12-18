@@ -6,7 +6,7 @@ and shows how a **replay buffer** prevents *catastrophic forgetting* when an old
 
 ## Live demo
 
-**[Open the interactive demo](LINK_HERE)**: compare strategies, step through the drift day by day,
+**[Open the interactive demo](https://fraud-continual-learning-69ajuxrvfegduwr6vjn45t.streamlit.app/)**: compare strategies, step through the drift day by day,
 and tune the Page-Hinkley drift detector yourself.
 
 ## Key results (5 seeds, mean ± std PR-AUC)
