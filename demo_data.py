@@ -3,8 +3,8 @@ from pathlib import Path
 
 import pandas as pd
 
-RESULTS_DIR = Path(__file__).resolve().parent.parent / "results"
-
+_HERE = Path(__file__).resolve().parent
+RESULTS_DIR = _HERE / "results" if (_HERE / "results").exists() else _HERE.parent / "results"
 STRATEGIES = ["Static", "Sliding window", "Drift-triggered", "Replay"]
 COLORS = ["#257de0", "#f47230", "#00b894", "#f2a600"]  # fixed order, matches STRATEGIES
 
