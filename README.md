@@ -4,6 +4,11 @@ Fraudsters change their tactics over time, and a model trained once quietly beco
 This project compares **model-update strategies** for fraud detection when fraud behaviour changes,
 and shows how a **replay buffer** prevents *catastrophic forgetting* when an old fraud pattern returns.
 
+## Live demo
+
+**[Open the interactive demo](LINK_HERE)**: compare strategies, step through the drift day by day,
+and tune the Page-Hinkley drift detector yourself.
+
 ## Key results (5 seeds, mean ± std PR-AUC)
 
 | Strategy | Before drift | New fraud tactic | Old tactic returns | Retrains | Train time (s) |
@@ -72,6 +77,11 @@ jupyter notebook
 ```
 Download PaySim into `data/raw/paysim.csv`, then run the notebooks in order.
 
+The demo app only reads the saved results in `results/`, so it runs without the dataset:
+```bash
+streamlit run app/app.py
+```
+
 ## Limitations
 
 - PaySim is simulated, and its fraud is easy to separate; results need confirming on real data.
@@ -83,7 +93,6 @@ Download PaySim into `data/raw/paysim.csv`, then run the notebooks in order.
 - Drift-triggered + Replay combined
 - Label-delay scenario
 - Second dataset (IEEE-CIS Fraud Detection)
-- Streamlit demo
 
 ## Author
 
