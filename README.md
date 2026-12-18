@@ -79,8 +79,7 @@ Download PaySim into `data/raw/paysim.csv`, then run the notebooks in order.
 
 The demo app only reads the saved results in `results/`, so it runs without the dataset:
 ```bash
-streamlit run app/app.py
-```
+streamlit run app.py```
 
 ## Limitations
 
